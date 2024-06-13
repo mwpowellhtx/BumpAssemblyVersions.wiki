@@ -1,6 +1,9 @@
 ## Bump version specifications
 
-After [_input files_](../TargetFiles) have been determined, then you must configure which versions to bump. We will enumerate more detailed options in a subsequent page, but here we are focused on the top most specification.
+[crawling]: <> (crawling relative paths does not quite work correctly we think)
+[crawling]: <> (./ does not know its root should be 'wiki')
+[crawling]: <> (furthermore ../ appears to crawl one too many levels)
+After [_input files_](../wiki/TargetFiles) have been determined, then you must configure which versions to bump. We will enumerate more detailed options in a subsequent page, but here we are focused on the top most specification.
 
 There are several known versions which may be bumped depending upon whether you are talking about the `Project XML` variety or the `Assembly Attribute` sort. These are enumerated as follows:
 
