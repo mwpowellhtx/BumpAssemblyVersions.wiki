@@ -1,8 +1,8 @@
 ## Bump version specification elements
 
-After determining the [_versions to include_](BumpVersionSpecs.md), the next thing is to decide on which elements to involve in the overall strategy. In doing so, there are _four_, sometimes _five_, such elements which which may be configured, _Major_, _Minor_, _Patch_, _Build_, and, sometimes, _Release_.
+After determining the [_versions to include_](../wiki/BumpVersionSpecs), the next thing is to decide on which elements to involve in the overall strategy. In doing so, there are _four_, sometimes _five_, such elements which which may be configured, _Major_, _Minor_, _Patch_, _Build_, and, sometimes, _Release_.
 
-Consumers choose not only the [_Version Provider_](VersionProviders.md), which will be covered in a subsequent section, but also the [_Version Provider Attributes_](#version-provider-attributes), which require a little more in depth presentation up front.
+Consumers choose not only the [_Version Provider_](../wiki/VersionProviders), which will be covered in a subsequent section, but also the [_Version Provider Attributes_](#version-provider-attributes), which require a little more in depth presentation up front.
 
 Version elements in order of significants, most significant first:
 
@@ -16,7 +16,7 @@ Version elements in order of significants, most significant first:
 
 ### Version provider attributes
 
-Unless otherwise indicated, attributes must all be prefixed with the desired [_version element_](#bump-version-specification-elements), i.e. `[Major|Minor|Patch|Build|Release]ProviderTemplate`. The `ProviderTemplate` suffix itself [_is always required_](VersionProviders.md), which instructs the algorithm which versioning components to which to apply strategies. Whereas the prefixes are optional, through which consumers may be more specific where to apply the strategies.
+Unless otherwise indicated, attributes must all be prefixed with the desired [_version element_](#bump-version-specification-elements), i.e. `[Major|Minor|Patch|Build|Release]ProviderTemplate`. The `ProviderTemplate` suffix itself [_is always required_](../wiki/VersionProviders), which instructs the algorithm which versioning components to which to apply strategies. Whereas the prefixes are optional, through which consumers may be more specific where to apply the strategies.
 
 |Element Attribute|Type|Values|Description|
 |---|---|---|---|
@@ -30,10 +30,10 @@ Unless otherwise indicated, attributes must all be prefixed with the desired [_v
 |ShouldDiscard <sup>\[[4](#release-increment-version-provider-specific)\]</sup> |`Boolean`|`true \| false`|Indicates whether the release label, whatever it happened to be, should be discarded.|
 
 ---
-<sup>\[<a name="bump-version-spec-attribs">1</a>\] Attributes provided without _Version Provider Prefixes_ <sup>\[[2](#version-provider-attrib-prefixes)\]</sup> apply for all _elements_ given by the [_Specification_](BumpVersionSpecs.md).</sup>
+<sup>\[<a name="bump-version-spec-attribs">1</a>\] Attributes provided without _Version Provider Prefixes_ <sup>\[[2](#version-provider-attrib-prefixes)\]</sup> apply for all _elements_ given by the [_Specification_](../wiki/BumpVersionSpecs).</sup>
 
-<sup>\[<a name="version-provider-attrib-prefixes">2</a>\] Some Bump Version Attributes may be specified for individual Version Providers as follows: `[Major|Minor|Patch|Template|Release]ProviderTemplate AttributeName`. As indicated here, this prefix is optional; when not specified, the attribute applies for the whole [_Specification_](BumpVersionSpecs.md).</sup>
+<sup>\[<a name="version-provider-attrib-prefixes">2</a>\] Some Bump Version Attributes may be specified for individual Version Providers as follows: `[Major|Minor|Patch|Template|Release]ProviderTemplate AttributeName`. As indicated here, this prefix is optional; when not specified, the attribute applies for the whole [_Specification_](../wiki/BumpVersionSpecs).</sup>
 
-<sup>\[<a name="spec-only-attribute">3</a>\] These attributes are all [_Specification_](BumpVersionSpecs.md) only attributes. That is, they apply for the _Specification_ as a whole and are not part of the individual specification _elements_.</sup>
+<sup>\[<a name="spec-only-attribute">3</a>\] These attributes are all [_Specification_](../wiki/BumpVersionSpecs) only attributes. That is, they apply for the _Specification_ as a whole and are not part of the individual specification _elements_.</sup>
 
 <sup>\[<a name="release-increment-version-provider-specific">4</a>\] These attributes apply only for the `PreReleaseIncrementVersionProvider`.</sup>
