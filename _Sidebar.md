@@ -1,10 +1,10 @@
 **BumpAssemblyVersions**
 
-.[Home](./)
-.[Target files](../wiki/TargetFiles)
-.[Bump version specifications](../wiki/BumpVersionSpecs)
-.[Bump version specification elements](../wiki/BumpVersionSpecElements)
-.[Version providers](../wiki/VersionProviders)
+* [Home](./)
+* [Target files](../wiki/TargetFiles)
+* [Bump version specifications](../wiki/BumpVersionSpecs)
+* [Bump version specification elements](../wiki/BumpVersionSpecElements)
+* [Version providers](../wiki/VersionProviders)
 
 <!-- [%collapsible]
 ====
