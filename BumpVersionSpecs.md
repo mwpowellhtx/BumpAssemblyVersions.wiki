@@ -1,6 +1,6 @@
 ## Bump version specifications
 
-After [_input files_](TargetFiles.md) have been determined, then you must configure which versions to bump. We will enumerate more detailed options in a subsequent page, but here we are focused on the top most specification.
+After [_input files_](../TargetFiles) have been determined, then you must configure which versions to bump. We will enumerate more detailed options in a subsequent page, but here we are focused on the top most specification.
 
 There are several known versions which may be bumped depending upon whether you are talking about the `Project XML` variety or the `Assembly Attribute` sort. These are enumerated as follows:
 
