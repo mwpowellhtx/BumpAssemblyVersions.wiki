@@ -1,6 +1,11 @@
 **BumpAssemblyVersions**
 
 * [Home](./)
+[%collapsible]
+====
+. link:./#overview[Overview]
+. link:./#objectives[Objectives]
+. link:./#table-of-contents[Table of contents]
 * [Target files](../wiki/TargetFiles)
 * [Bump version specifications](../wiki/BumpVersionSpecs)
 * [Bump version specification elements](../wiki/BumpVersionSpecElements)
