@@ -1,6 +1,6 @@
 ## Version providers
 
-The prefixed `ProviderTemplate` attribute is always required. The attribute value itself may be any unique prefix selecting one of the following _Version Providers_. For instance, `DayOfYearVersionProvider`, then you may shorten that to `DayOfYear` or even `DayOf`, and the task will select the correct provider. You may not, however, shorten that to `Day` as that would lead to a confusion between `DayOfYearVersionProvider` and `DayVersionProvider`, in this particular instance. Rinse and repeat for the several [_Version Elements_](BumpVersionSpecElements.md).
+The prefixed `ProviderTemplate` attribute is always required. The attribute value itself may be any unique prefix selecting one of the following _Version Providers_. For instance, `DayOfYearVersionProvider`, then you may shorten that to `DayOfYear` or even `DayOf`, and the task will select the correct provider. You may not, however, shorten that to `Day` as that would lead to a confusion between `DayOfYearVersionProvider` and `DayVersionProvider`, in this particular instance. Rinse and repeat for the several [_Version Elements_](../wiki/BumpVersionSpecElements).
 
 |Version Provider|Description|
 |----------------|-----------|
