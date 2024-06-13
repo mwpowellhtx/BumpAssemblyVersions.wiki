@@ -23,8 +23,8 @@ Given these two points, I drew from the best of both of these and delivered [`Bu
 
 ## Table of contents
 
-1. [Usage](Usage.md)
-1. [Target files](TargetFiles.md)
-1. [Bump version specifications](BumpVersionSpecs.md)
-1. [Bump version specification elements](BumpVersionSpecElements.md)
-1. [Version providers](VersionProviders.md)
+1. [[Usage]]
+1. [[Target files|TargetFiles]]
+1. [[Bump version specifications|BumpVersionSpecs]]
+1. [[Bump version specification elements|BumpVersionSpecElements]]
+1. [[Version providers|VersionProviders]]
