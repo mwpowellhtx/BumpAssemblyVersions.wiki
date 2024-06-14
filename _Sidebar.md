@@ -26,15 +26,15 @@
     <li><a href="../wiki/TargetFiles#specifying-additional-files-to-bump">Specifying additional files to bump</a></li>
   </ul>
 </details>
-<details>
-  <summary><a href="../wiki/BumpVersionSpecs">Bump version specifications</a></summary>
-</details>
+<!-- Just use a simple open <li/> without the container <ul/>,
+  when there are no subordinate collapsible items.
+  https://w3schools.com/tags/tag_ul.asp
+  -->
+<li><a href="../wiki/BumpVersionSpecs">Bump version specifications</a></li>
 <details>
   <summary><a href="../wiki/BumpVersionSpecElements">Bump version specification elements</a></summary>
   <ul>
     <li><a href="../wiki/BumpVersionSpecElements#version-provider-attributes">Version provider attributes</a></li>
   </ul>
 </details>
-<details>
-  <summary><a href="../wiki/VersionProviders">Version providers</a></summary>
-</details>
+<li><a href="../wiki/VersionProviders">Version providers</a></li>
