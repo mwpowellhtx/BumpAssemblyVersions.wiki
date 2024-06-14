@@ -1,16 +1,17 @@
 **BumpAssemblyVersions**
 
+<!-- TODO: is a bit messy, but effectively gets the job done, by allowing us to arrange
+  and structure, and most important embed linkage toward, the pages, sections, etc.
+  -->
 <details>
   <summary><a href="../wiki">Home</a></summary>
   <ul>
     <li><a href="../wiki#overview">Overview</a></li>
+    <li><a href="../wiki#objectives">Objectives</a></li>
+    <li><a href="../wiki#table-of-contents">Table of contents</a></li>
   </ul>
 </details>
 <!-- 
-[%collapsible]
-. link:./#overview[Overview]
-. link:./#objectives[Objectives]
-. link:./#table-of-contents[Table of contents] -->
 * [Target files](../wiki/TargetFiles)
 * [Bump version specifications](../wiki/BumpVersionSpecs)
 * [Bump version specification elements](../wiki/BumpVersionSpecElements)
