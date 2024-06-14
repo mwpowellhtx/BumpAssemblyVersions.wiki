@@ -18,7 +18,7 @@ The prefixed `ProviderTemplate` attribute is always required. The attribute valu
 |`MinutesSinceMidnightVersionProvider` <sup>\[[1](#date-time-based-version-provider) [4](#version-provider-right-justified-zero-padded)\]</sup>|Yields the Minutes Since Midnight element.|
 |`MonthDayOfMonthMultipartVersionProvider` <sup>\[[1](#date-time-based-version-provider) [4](#version-provider-right-justified-zero-padded)\]</sup>|Yields the Month and Day of the Month multipart element in the form `MMDD`.|
 |`MonthVersionProvider` <sup>\[[1](#date-time-based-version-provider) [4](#version-provider-right-justified-zero-padded)\]</sup>|Yields the Month element in the form `M`.|
-|`NoOpVersionProvider` <sup>\[[3](#version-provider-for-internal-use-only)\]</sup>|The _No Op_ provider is used when no provider was specified. It assumes a pass through for whatever the [version element](#bump-version-element-specifications) might have been.|
+|`NoOpVersionProvider` <sup>\[[3](#version-provider-for-internal-use-only)\]</sup>|The _No Op_ provider is used when no provider was specified. It assumes a pass through for whatever the [version element](../wiki/BumpVersionSpecElements) might have been.|
 |`PreReleaseIncrementVersionProvider` <sup>\[[2](#version-provider-may-reset)\]</sup>||
 |`SecondsSinceMidnightVersionProvider` <sup>\[[1](#date-time-based-version-provider) [4](#version-provider-right-justified-zero-padded)\]</sup>|Yields the Seconds Since Midnight element.|
 |`ShortYearDayOfYearMultipartVersionProvider` <sup>\[[1](#date-time-based-version-provider) [4](#version-provider-right-justified-zero-padded)\]</sup>|Yields the Short Year and Day of Year multipart element in the form `YYDDD`.|
