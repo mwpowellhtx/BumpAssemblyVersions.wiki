@@ -1,9 +1,11 @@
 **BumpAssemblyVersions**
 
-* [Home](./)
-  <details>
-    <summary>[./#overview](Overview)</summary>
-  </details>
+<details>
+  <summary><a href="../wiki">Home</a></summary>
+  <ul>
+    <li><a href="../wiki#overview">Overview</a></li>
+  </ul>
+</details>
 <!-- 
 [%collapsible]
 . link:./#overview[Overview]
