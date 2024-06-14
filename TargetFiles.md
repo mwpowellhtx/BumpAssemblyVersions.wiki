@@ -4,15 +4,15 @@ The target files eligible for bumped versions include the following.
 
 1. The dotnet SDK style `.csproj` file, an XML based strategic element replacement of the versions.
     * i.e. `<Version>1.2.3.4</Version>`.
-1. `AssemblyInfo.cs` based Version assembly attributes.
+1. `AssemblyInfo.cs` based _version assembly attributes_.
     * i.e. `[assembly: AssemblyVersion("1.2.3.4")]`
 
 ### Candidate specifications
 
-1. The custom task includes your `.csproj` file by default at first.
+1. The custom task includes your `.csproj` file by default.
 1. Additionally, the default set of included files also includes the `AssemblyInfo.cs` file when such a one exists.
 
-Consumers get this one _"for free"_ as it were, out of the box, since it is the most common use case pattern. Any others, the consumer must specify. Paths are relative to that of the project file.
+Consumers get both of these _"for free"_ as it were, out of the box, since they are the most common use case pattern. The consumer may specify additional such assets to include; all paths are relative to that of the project file.
 
 ```xml
 <ItemGroup>
@@ -33,4 +33,4 @@ Specifying additional files to bump is the simplest of use cases to consider. Re
 Note, these do not have to live in a `Properties` directory, nor do they have to be called `AdditionalAssemblyInfo.cs`. See also caveats <sup>\[[1](#msbuild-caveats)\]</sup> concerning mixing with different `MSBuild` conventions.
 
 ---
-<sup>\[<a name="msbuild-caveats">1</a>\] With any of these inputs, usual `MSBuild` `Condition` guidance applies, so you may mix and match the specified files to bump depending on `Configuration` or other criteria at your discretion.</sup>
+<sup>\[<a name="msbuild-caveats">1</a>\] With any of these inputs, usual `MSBuild` `Condition` guidance applies, so you may mix and match the specified files to bump depending on `Configuration`, `TargetFramework`, or other criteria, at your discretion.</sup>

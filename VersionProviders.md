@@ -28,9 +28,9 @@ The prefixed `ProviderTemplate` attribute is always required. The attribute valu
 |`YearVersionProvider` <sup>\[[1](#date-time-based-version-provider) [4](#version-provider-right-justified-zero-padded)\]</sup>|Yields the Year element in the form `YYYY`.|
 
 ---
-<sup>\[<a name="date-time-based-version-provider">1</a>\] All _Version Providers_ support a `Timestamp`, but some depend on it as essential to their operation. In addition, you may specify whether to [`UseUtc`](#version-provider-attributes) either for the individual [Elements](#bump-version-element-specifications) or for the [Specification](#bump-version-specifications) as a whole.</sup>
+<sup>\[<a name="date-time-based-version-provider">1</a>\] All _Version Providers_ support a `Timestamp`, but some depend on it as essential to their operation. In addition, you may specify whether to [`UseUtc`](../wiki/BumpVersionSpecElements#version-provider-attributes) either for the individual [_Elements_](../wiki/BumpVersionSpecElements) or for the [_Specification_](../wiki/BumpVersionSpecs) as a whole.</sup>
 
-<sup>\[<a name="version-provider-may-reset">2</a>\] Some *Version Providers* support whether it `May Reset`, either for the individual [Elements](#bump-version-element-specifications) or for the [Specification](#bump-version-specifications) as a whole. If any of the *more significant* providers `Changed` in any way, then the affected provider will reset.</sup>
+<sup>\[<a name="version-provider-may-reset">2</a>\] Some *Version Providers* support whether it `May Reset`, either for the individual [_Elements_](../wiki/BumpVersionSpecElements) or for the [_Specification_](../wiki/BumpVersionSpecs) as a whole. If any of the *more significant* providers `Changed` in any way, then the affected provider will reset.</sup>
 
 <sup>\[<a name="version-provider-for-internal-use-only">3</a>\] Some _Version Providers_ are `For Internal Use Only`.</sup>
 

@@ -17,7 +17,6 @@
   <ul>
     <li><a href="../wiki#overview">Overview</a></li>
     <li><a href="../wiki#objectives">Objectives</a></li>
-    <li><a href="../wiki#table-of-contents">Table of contents</a></li>
   </ul>
 </details>
 <details open>
