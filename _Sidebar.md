@@ -8,6 +8,9 @@
   the job done, by allowing us to arrange and structure, and most important embed
   linkage toward, the pages, sections, etc.
   -->
+<!-- TODO: Is there a better way to structure this, with ul/li levels?
+  https://w3schools.com/tags/tag_ul.asp
+  -->
 <details>
   <summary><a href="../wiki">Home</a></summary>
   <ul>
@@ -23,20 +26,15 @@
     <li><a href="../wiki/TargetFiles#specifying-additional-files-to-bump">Specifying additional files to bump</a></li>
   </ul>
 </details>
-<!-- 
-* [Bump version specifications](../wiki/BumpVersionSpecs)
-* [Bump version specification elements](../wiki/BumpVersionSpecElements)
-* [Version providers](../wiki/VersionProviders)
-
-<!-- [%collapsible]
-====
-. link:./subitem1[Subitem 1]
-. link:./subitem2[Subitem 2]
-====
-.Main 2
-[%collapsible]
-====
-. link:./subitem3[Subitem 3]
-. link:./subitem4[Subitem 4]
-====
--->
+<details>
+  <summary><a href="../wiki/BumpVersionSpecs">Bump version specifications</a></summary>
+</details>
+<details>
+  <summary><a href="../wiki/BumpVersionSpecElements">Bump version specification elements</a></summary>
+  <ul>
+    <li><a href="../wiki/BumpVersionSpecElements#version-provider-attributes">Version provider attributes</a></li>
+  </ul>
+</details>
+<details>
+  <summary><a href="../wiki/VersionProviders">Version providers</a></summary>
+</details>
