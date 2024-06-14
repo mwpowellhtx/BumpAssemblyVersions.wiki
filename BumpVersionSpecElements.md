@@ -2,7 +2,7 @@
 
 After determining the [_versions to include_](../wiki/BumpVersionSpecs), the next thing is to decide on which elements to involve in the overall strategy. In doing so, there are _four_, sometimes _five_, such elements which which may be configured, _Major_, _Minor_, _Patch_, _Build_, and, sometimes, _Release_.
 
-Consumers choose not only the [_Version Provider_](../wiki/VersionProviders), which will be covered in a subsequent section, but also the [_Version Provider Attributes_](../wiki\VersionProviders), which require a little more in depth presentation up front.
+Consumers choose not only the [_Version Provider_](../wiki/VersionProviders), which will be covered in a subsequent section, but also the [_Version Provider Attributes_](../wiki/VersionProviders), which require a little more in depth presentation up front.
 
 Version elements in order of significants, most significant first:
 
