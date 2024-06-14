@@ -20,11 +20,3 @@ I also took a look at [_Precision Infinity Automatic Versions_](https://marketpl
 Take aways from this, at least in this professional's opinion, gone are the days of installed extensions, I think. If you are not delivering at least a [`VSIX`](https://learn.microsoft.com/en-us/visualstudio/extensibility/shipping-visual-studio-extensions), let alone a simple [_development only NuGet package_](https://learn.microsoft.com/en-us/nuget/quickstart/install-and-use-a-package-in-visual-studio), chances are your product will be left in the stone ages. Perhaps a naive outlook; I do think the tools `NuGet` package delivery is better, at least in some cases.
 
 Given these two points, I drew from the best of both of these and delivered [`BumpAssemblyVersions`](https://github.com/mwpowellhtx/BumpAssemblyVersions), which has the flexibility of a development only `NuGet` available assembly version bumping package, as well as a breadth of version bumping strategies.
-
-## Table of contents
-
-1. [[Usage]]
-1. [[Target files|TargetFiles]]
-1. [[Bump version specifications|BumpVersionSpecs]]
-1. [[Bump version specification elements|BumpVersionSpecElements]]
-1. [[Version providers|VersionProviders]]
