@@ -15,7 +15,9 @@ I also took a look at [_Precision Infinity Automatic Versions_](https://marketpl
 [VS marketplace shields issue]: <> (Expose version etc from Visual Studio Marketplace badges https://github.com/badges/shields/issues/10246)
 
 ![MSBump (NuGet)](https://img.shields.io/nuget/v/MSBump?label=MSBump%20(NuGet))
-![Precision Infinity Automatic Versions (Visual Studio Marketplace)](https://img.shields.io/visual-studio-marketplace/d/PrecisionInfinity.AutomaticVersions?label=Precision%20Infinity%20Automatic%20Versions%20(Visual%20Studio%20Marketplace))
+
+![Precision Infinity Automatic Versions (Visual Studio Marketplace)](https://img.shields.io/visual-studio-marketplace/v/PrecisionInfinity.AutomaticVersions?label=Precision%20Infinity%20Automatic%20Versions%20(Visual%20Studio%20Marketplace))
+
 
 Take aways from this, at least in this professional's opinion, gone are the days of installed extensions, I think. If you are not delivering at least a [`VSIX`](https://learn.microsoft.com/en-us/visualstudio/extensibility/shipping-visual-studio-extensions), let alone a simple [_development only NuGet package_](https://learn.microsoft.com/en-us/nuget/quickstart/install-and-use-a-package-in-visual-studio), chances are your product will be left in the stone ages. Perhaps a naive outlook; I do think the tools `NuGet` package delivery is better, at least in some cases.
 
