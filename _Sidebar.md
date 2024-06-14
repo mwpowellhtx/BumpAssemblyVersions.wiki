@@ -10,8 +10,9 @@
   -->
 <!-- TODO: Is there a better way to structure this, with ul/li levels?
   https://w3schools.com/tags/tag_ul.asp
+  https://w3schools.com/TAGS/tag_details.asp
   -->
-<details>
+<details open>
   <summary><a href="../wiki">Home</a></summary>
   <ul>
     <li><a href="../wiki#overview">Overview</a></li>
@@ -19,22 +20,30 @@
     <li><a href="../wiki#table-of-contents">Table of contents</a></li>
   </ul>
 </details>
-<details>
+<details open>
   <summary><a href="../wiki/TargetFiles">Target files</a></summary>
   <ul>
+    <li><a href="../wiki/TargetFiles#target-files">Target files</a></li>
     <li><a href="../wiki/TargetFiles#candidate-specifications">Candidate specifications</a></li>
     <li><a href="../wiki/TargetFiles#specifying-additional-files-to-bump">Specifying additional files to bump</a></li>
   </ul>
 </details>
-<!-- Just use a simple open <li/> without the container <ul/>,
-  when there are no subordinate collapsible items.
-  https://w3schools.com/tags/tag_ul.asp
-  -->
-<li><a href="../wiki/BumpVersionSpecs">Bump version specifications</a></li>
-<details>
+<details open>
+  <summary><a href="../wiki/BumpVersionSpecs">Bump version specifications</a></summary>
+  <ul>
+    <li><a href="../wiki/BumpVersionSpecs#bump-version-specifications">Bump version specifications</a></li>
+  </ul>
+</details>
+<details open>
   <summary><a href="../wiki/BumpVersionSpecElements">Bump version specification elements</a></summary>
   <ul>
+    <li><a href="../wiki/BumpVersionSpecElements#bump-version-specification-elements">Bump version specification elements</a></li>
     <li><a href="../wiki/BumpVersionSpecElements#version-provider-attributes">Version provider attributes</a></li>
   </ul>
 </details>
-<li><a href="../wiki/VersionProviders">Version providers</a></li>
+<details open>
+  <summary><a href="../wiki/VersionProviders">Version providers</a></summary>
+  <ul>
+    <li><a href="../wiki/VersionProviders#version-providers">Version providers</a></li>
+  </ul>
+</details>
